@@ -1,0 +1,209 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #FFE0E0;
+}
+header {
+    background: #F04444;
+    padding: 2px 10px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-family: 'Anton', sans-serif;
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    height: 100px;
+}
+.separador {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+.logo #arriba1 {
+    color:#ffffff;
+    letter-spacing: 1.5px;
+    font-weight: 500;
+    font-size: 1.4rem;
+}
+.logo #abajo1 {
+    letter-spacing: 1.5px;
+    color:#ffffff;
+    font-weight:600;
+    font-size: 1.8rem;
+}
+.menu {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    margin-right: 20px;
+}
+.menu li a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 10px 25px;
+    border: 3px solid #ffffff;
+    border-radius: 50px;
+    margin: 0 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.menu li a.active {
+    border: 3px solid #ffffff;
+    background: #ffffff;
+    color: #F04444;
+}
+.menu:has(a:hover) a.active {
+    background: transparent;
+    color: #ffffff;;
+}
+.menu li a:hover {
+    background: #ffffff;
+    color: #F04444;
+    border: 8px solid #ffffff;
+}
+/*contactanos*/
+.contenido-contactanos {
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #F04444;
+}
+
+
+
+/* footer d:*/
+.footer {
+    background: #F04444;
+    color: #fff;
+    padding: 50px 80px;
+    display: flex;
+    gap: 40px;
+    flex: 1;
+}
+
+.logo-footer-top{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Anton', sans-serif;
+    padding-block-end: 20px;
+    padding-left: 30px;
+    padding-top: 40px;
+}
+.logo-footer img {
+    width: 50px;
+}
+
+.logo-footer-top img{
+    width: 150px;
+}
+
+.footer_title{
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    color: #fff;
+}
+
+.footer_title #arriba1{
+    font-size: 1.8rem;
+}
+.footer_title #abajo1{
+    font-size: 2.5rem;
+} 
+
+.slogan {
+    font-weight: 900;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    margin: 0 auto;
+    text-align: center;
+}
+.logo-footer p {
+    font-size: 1rem;
+    margin-top: 15px;
+    line-height: 1.5;
+    text-align: center;
+    margin-right: 40px;
+}
+.info-footer h4 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+.horario {
+    padding: 0;
+}
+.horario li {
+    margin-bottom: 8px;
+    margin-left: 15px;
+}
+.nota {
+    font-size: 0.9rem;
+    margin: 15px 80px 25px 0px;
+}
+.links-footer {
+    list-style: none;
+    padding: 0;
+}
+.links-footer li {
+    margin-bottom: 8px;
+}
+.links-footer a {
+    color: #fff;
+    text-decoration: underline;
+}
+.contacto-footer h4 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    text-align: center;
+}
+.redes {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    justify-content: center;
+}
+.redes img {
+    width: 45px;
+}
+.form-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.form-footer input {
+    width: 60%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    outline: none;
+}
+.check {
+    font-size: 0.85rem;
+    display: flex;
+    margin-bottom: 20px;
+    width: 80%;
+}
+.check input {
+    transform: scale(0.5);
+}
+.form-footer button {
+    background: #fff;
+    color: #F04444;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer; 
+}
+
+
+

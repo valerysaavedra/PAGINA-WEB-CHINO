@@ -1,0 +1,1419 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #FFE0E0;
+}
+/*header d:*/
+header {
+    background: #fff;
+    padding: 2px 10px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-family: 'Anton', sans-serif;
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    height: 100px;
+}
+.separador {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+.logo #arriba1 {
+    color: #000;
+    letter-spacing: 1.5px;
+    font-weight: 500;
+    font-size: 1.4rem;
+}
+.logo #abajo1 {
+    letter-spacing: 1.5px;
+    color: #F04444;
+    font-weight: 600;
+    font-size: 2rem;
+}
+.menu {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0 20px 0 0;
+}
+.menu li a {
+    text-decoration: none;
+    color: #000;
+    padding: 10px 25px;
+    border: 3px solid #F04444;
+    border-radius: 50px;
+    margin: 0 10px;
+    font-weight: 600;
+    transition: 0.3s;
+    background: #fff;
+}
+.menu li a:hover {
+    background: #F04444;
+    color: #fff;
+}
+/*patitas d:*/
+.patitas {
+    display: flex;
+    overflow: hidden;
+    justify-content: space-between;
+    padding: 40px 200px 40px 140px;
+}
+#texto2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 40px;
+    margin: 15px 0;
+    line-height: 1.1;
+}
+#texto2 span {
+    color: #F04444;
+}
+.texto1 {
+    padding-top: 60px;
+    max-width: 480px;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    font-weight: 550;
+}
+.texto1 p {
+    margin: 15px 0;
+}
+.boton {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #F04444;
+    color: #fff;
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 50px;
+    font-weight: 700;
+}
+.imagenes {
+    position: relative;
+}
+.imagenes figure img {
+    width: 230px;
+    border-radius: 15px;
+    border: 7px solid #fff;
+}
+.img1 {
+    position: absolute;
+    top: 0;
+    right: 50px;
+}
+.img2 {
+    position: absolute;
+    top: 110px;
+    right: -150px;
+}
+/* nosotros d: */
+.nosotros {
+    display: flex;
+    gap: 80px;
+    padding: 0 140px 0 0;
+    background: #fff;
+}
+.historia {
+    background: #F04444;
+    color: #fff;
+    padding: 60px 60px 60px 100px;
+    flex: 1;
+}
+.historia h2 {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: 200;
+}
+.historia p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.opiniones {
+    flex: 1;
+}
+
+.titulo-opinion {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    padding-top: 60px;
+}
+
+.titulo-opinion h3 {
+    color: #F04444;
+    font-size: 1.2rem;
+    font-weight: 900;
+    text-align: right;
+    margin-bottom: 30px;
+}
+
+.titulo-opinion h3 span {
+    color: #000;
+}
+
+.flecha {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    background: #F04444;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.flecha-opinion {
+    display: none;
+}
+
+.comentario {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    border: 5px solid #ccc;
+    border-radius: 30px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+}
+
+.comentario strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.comentario p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* confianza d: */
+.confianza {
+    background: #fff;
+    text-align: center;
+    font-family: 'Anton', sans-serif;
+    font-size: 2.2rem;
+    padding: 20px 0;
+    margin: 0;
+    letter-spacing: 5px;
+    font-weight: 300;
+}
+
+.confianza span {
+    color: #F04444;
+}
+
+.marcas_general {
+    background: #fff;
+    position: relative;
+}
+
+.marcas {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 60px 50px 80px;
+    flex-wrap: wrap;
+}
+
+.marca-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 200px;
+}
+
+.logo-marca {
+    width: 180px;
+    height: 180px;
+    background: #FFB8C6;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.logo-marca img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+}
+
+.cuchillos {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+    justify-content: center;
+}
+
+.cuchillo {
+    font-size: 28px;
+    color: #FFD700;
+}
+
+.cuchillo::before {
+    content: ''; /* Aquí puedes agregar una imagen de estrella */
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-image: url('ruta/a/estrella.svg');
+    background-size: contain;
+}
+
+.marca-nombre {
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.marca-testimonio {
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.4;
+    font-style: italic;
+}
+
+.carrusel_btn {
+    display: none;
+}
+
+/* Preg. Frec. d: */
+.PregFrec {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 80px 80px;
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+    background: #fff;
+}
+
+.faq-left {
+    flex: 1;
+}
+
+.faq-titulo {
+    font-family: 'Anton', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.faq-titulo span {
+    color: #F04444;
+}
+
+.faq-item {
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 15px;
+}
+
+.faq-pregunta {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.faq-pregunta:hover {
+    opacity: 0.8;
+}
+
+.faq-icono {
+    width: 40px;
+    height: 40px;
+    background: #F04444;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.faq-pregunta-texto {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #000;
+}
+
+.faq-respuesta {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding-left: 60px;
+}
+
+.faq-respuesta-texto {
+    color: #333;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.faq-right {
+    margin-top: 140px;
+}
+
+.mapa-container {
+    background: #FFB8C6;
+    border-radius: 15px;
+    padding: 15px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mapa-placeholder {
+    background: #fff;
+    border-radius: 15px;
+    display: inline-block;
+}
+
+.mapa-placeholder img {
+    max-width: 500px; 
+    height: auto;
+    border-radius: 15px;
+}
+
+/* Fotter :3*/
+.footer {
+    background: #F04444;
+    color: #fff;
+    padding: 50px 80px;
+    display: flex;
+    gap: 40px;
+}
+
+.logo-footer-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Anton', sans-serif;
+    padding: 40px 0 20px 30px;
+}
+
+.logo-footer img {
+    width: 50px;
+}
+
+.logo-footer-top img {
+    width: 150px;
+}
+
+.footer_title {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    color: #fff;
+}
+
+.footer_title #arriba1 {
+    font-size: 1.8rem;
+}
+
+.footer_title #abajo1 {
+    font-size: 2.5rem;
+} 
+
+.slogan {
+    font-weight: 900;
+    font-size: 1.2rem;
+    margin: 20px auto 0;
+    text-align: center;
+}
+
+.logo-footer p {
+    font-size: 1rem;
+    margin-top: 15px;
+    margin-right: 40px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.info-footer h4 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.horario {
+    padding: 0;
+}
+
+.horario li {
+    margin-bottom: 8px;
+    margin-left: 15px;
+}
+
+.nota {
+    font-size: 0.9rem;
+    margin: 15px 80px 25px 0;
+}
+
+.links-footer {
+    list-style: none;
+    padding: 0;
+}
+
+.links-footer li {
+    margin-bottom: 8px;
+}
+
+.links-footer a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.contacto-footer h4 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.redes {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    justify-content: center;
+}
+
+.redes img {
+    width: 45px;
+}
+
+.form-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-footer input {
+    width: 60%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    outline: none;
+}
+
+.check {
+    font-size: 0.85rem;
+    display: flex;
+    margin-bottom: 20px;
+    width: 80%;
+}
+
+.check input {
+    transform: scale(0.5);
+}
+
+.form-footer button {
+    background: #fff;
+    color: #F04444;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer; 
+}
+
+.footer_cel {
+    display: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .patitas {
+        padding: 30px 100px 30px 80px;
+    }
+    
+    .nosotros {
+        padding: 0 80px 0 0;
+    }
+    
+    .imagenes figure img {
+        width: 200px;
+    }
+    
+    .img2 {
+        right: -90px;
+    }
+    
+    .marcas {
+        padding: 40px 20px 60px;
+        gap: 30px;
+    }
+    
+    .marca-item {
+        max-width: 150px;
+    }
+
+    .logo-marca {
+        width: 150px;
+        height: 150px;
+    }
+
+    .marca-nombre {
+        font-size: 1rem;
+    }
+
+    .marca-testimonio {
+        font-size: 0.85rem;
+    }
+
+    .cuchillo {
+        font-size: 24px;
+    }
+    
+    .PregFrec {
+        padding: 0px 40px 40px 40px;
+        gap: 40px;
+    }
+    
+    .faq-right {
+        flex: 0 0 350px;
+    }
+    
+    .mapa-container {
+        padding: 10px; 
+    }
+    
+    .mapa-placeholder img {
+        max-width: 400px;
+    }
+    .horario li {
+        white-space: nowrap;
+    }
+    .form-footer input {
+        width: 120%;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Header */
+    .logo img {
+        height: 70px;
+    }
+    
+    .logo #arriba1 {
+        font-size: 1.1rem;
+    }
+    
+    .logo #abajo1 {
+        font-size: 1.5rem;
+    }
+    
+    .menu {
+        gap: 10px;
+    }
+    
+    .menu li a {
+        margin: 0;
+        padding: 8px 12px;
+    }
+    
+    /* Patitas */
+    .patitas {
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+    
+    .texto1 {
+        max-width: 100%;
+        padding-top: 0;
+    }
+    
+    .texto1 p {
+        padding: 0 50px;
+    }
+    
+    .patitas #texto2 p {
+        font-size: 40px;
+    }
+    
+    .boton {
+        padding: 12px 30px;
+        font-size: 0.95rem;
+    }
+    
+    .imagenes {
+        display: none;
+    }
+    
+    /* Nosotros */
+    .nosotros {
+        gap: 0;
+        flex-direction: column;
+        padding: 0;
+    }
+    
+    .historia {
+        padding: 30px 20px;
+        text-align: center;
+    }
+    
+    .opiniones {
+        position: relative;
+        padding: 20px 50px;
+    }
+    
+    .titulo-opinion {
+        padding: 30px 0 20px;
+        justify-content: center;  
+        margin-bottom: 20px;
+    }
+    
+    .titulo-opinion h3 {
+        font-size: 1.7rem;
+        margin: 0;
+    }
+    
+    .titulo-opinion .flecha {
+        display: none;
+    }
+    
+    .comentarios-carrusel {
+        display: flex;
+        overflow: hidden;
+        flex-wrap: nowrap;
+        gap: 20px;
+        width: 100%;
+    }
+    
+    .comentario {
+        min-width: calc(44% - 10px);
+        max-width: calc(44% - 10px);
+        flex-shrink: 0;
+        border: 3px solid #ccc;
+        border-radius: 20px;
+        padding: 20px 15px;
+        margin: 0;
+        background: #fff;
+    }
+    
+    .comentario img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        flex-shrink: 0;
+    }
+    
+    .texto-comentario {
+        text-align: left;
+    }
+    
+    .comentario strong {
+        font-size: 1rem;
+        display: block;
+        margin-bottom: 8px;
+        color: #000;
+    }
+    
+    .comentario p {
+        font-size: 0.85rem;
+        line-height: 1.4;
+        margin: 0;
+        color: #333;
+    }
+    
+    .flecha-opinion {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        top: 65%;
+        transform: translateY(-50%);
+        width: 30px;
+        height: 30px;
+        background: #F04444;
+        border: none;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 24px;
+        margin: 0 10px;
+        font-weight: bold;
+        cursor: pointer;
+        z-index: 10;
+        transition: all 0.3s ease;
+    }
+    
+    .flecha-opinion:active {
+        transform: translateY(-50%) scale(0.9);
+    }
+    
+    .flecha-opinion.prev {
+        left: 5px;
+    }
+    
+    .flecha-opinion.next {
+        right: 5px;
+    }
+    
+    .flecha-opinion:disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+    }
+    
+    /* Confianza */
+    .confianza {
+        font-size: 1.8rem;
+        letter-spacing: 2px;
+        padding: 15px 10px;
+    }
+    
+    /* Marcas */
+    .marcas_general {
+        padding: 40px 60px 60px;
+        position: relative;
+    }
+    
+    .marcas {
+        overflow: hidden;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 20px;
+        padding: 0 10px;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .marca-item {
+        min-width: calc(33.333% - 14px);
+        max-width: calc(33.333% - 14px);
+        flex-shrink: 0;
+    }
+    
+    .logo-marca {
+        width: 100%;
+        height: 120px;
+        margin-bottom: 15px;
+    }
+    
+    .marca-nombre {
+        font-size: 0.9rem;
+    }
+    
+    .marca-testimonio {
+        font-size: 0.75rem;
+    }
+    
+    .cuchillo {
+        font-size: 20px;
+    }
+
+    .cuchillos {
+        gap: 5px;
+        margin-bottom: 10px;
+    }
+    
+    .carrusel_btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 35px;
+        height: 35px;
+        background: #F04444;
+        border: none;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 20px;
+        font-weight: bold;
+        margin: 0 10px;
+        cursor: pointer;
+        z-index: 10;
+        transition: all 0.3s ease;
+    }
+
+    .carrusel_btn:active {
+        transform: translateY(-50%) scale(0.95);
+    }
+
+    .carrusel_btn.prev {
+        left: 10px;
+    }
+    
+    .carrusel_btn.next {
+        right: 10px;
+    }
+    
+    .carrusel_btn:disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+    }
+    
+    /* FAQ */
+    .PregFrec {
+        flex-direction: column;
+        padding: 0 60px 30px;
+    }
+
+    .faq-titulo {
+        font-size: 2rem;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .faq-pregunta {
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .faq-icono {
+        width: 35px;
+        height: 35px;
+        font-size: 18px;
+    }
+
+    .faq-pregunta-texto {
+        font-size: 1rem;
+    }
+
+    .faq-respuesta {
+        padding-left: 50px;
+    }
+
+    .faq-item.active .faq-respuesta {
+        padding-bottom: 15px;
+    }
+
+    .faq-right {
+        display: none;
+    }
+    
+    /* Footer */
+    .footer {
+        display: none;
+    }
+    
+    /* Footer Móvil */
+    .footer_cel {
+        display: block;
+        background: #F04444;
+        color: #fff;
+        padding: 40px 30px 30px 40px;
+    }
+    .naveg_foot_cel {
+        text-align: center;
+        padding-bottom: 30px;
+        margin-bottom: 30px;
+    }
+    .naveg_foot_cel .links-footer {
+        padding: 0;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+    .naveg_foot_cel .links-footer li {
+        margin: 0;
+    }
+    .naveg_foot_cel .links-footer a {
+        color: #fff;
+        font-weight: 600;
+        font-size: 1rem;
+        border-bottom: 2px solid transparent;
+        padding-bottom: 3px;
+    }
+    .info_footer_cel {
+        display: flex;
+        gap:40px;
+        margin-bottom: 30px;
+    }
+    .info_footer_cel .logo-footer-top {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 25px;
+        padding: 0;
+    }
+    .info_footer_cel .logo-footer-top img {
+        width: 120px;
+    }
+    .info_footer_cel .footer_title {
+        display: flex;
+        flex-direction: column;
+        line-height: 1;
+        font-family: 'Anton', sans-serif;
+    }
+    .info_footer_cel .footer_title #arriba1 {
+        font-size: 1.0rem;
+        letter-spacing: 1.5px;
+    }
+    .info_footer_cel .footer_title #abajo1 {
+        font-size: 1.7rem;
+    }
+    .info_footer_cel .info-footer h4 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+        font-family: 'Inter', sans-serif;
+    }
+    .info_footer_cel .horario {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 15px 0;
+    }
+    .info_footer_cel .horario li {
+        margin: 5px 0;
+        font-size: 0.95rem;
+        white-space: nowrap;
+    }
+    .info_footer_cel .nota {
+        font-size: 0.85rem;
+        margin: 10px 0 20px 0;
+        font-style: italic;
+    }
+    .info_footer_cel .redes {
+        gap: 20px;
+        margin-top: 20px;
+    }
+    .info_footer_cel .redes img {
+        width: 50px;
+    }
+    .footer_cel .contacto-footer {
+        padding: 25px 20px;
+        display: flex;
+        gap:40px;
+    }
+    .footer_cel .contacto-footer h4 {
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+        text-align: center;
+        font-weight: 700;
+        font-family: 'Anton', sans-serif;
+        letter-spacing: 1px;
+    }
+    .form-footer_cel {
+        display: flexbox;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .form-footer_cel input {
+        width: 100%;
+        max-width: 400px;
+        padding: 15px;          
+        margin-bottom: 15px;
+        border: none;
+        font-size: 1rem;
+        outline: none;
+    }
+    .check-text {
+        font-size: 0.9rem;
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+        gap: 10px;
+        max-width: 400px;         
+    }
+    .check-text input {
+        transform: scale(1.3);
+    }
+    .boton-contact {
+        display: flex;
+        align-items: center;
+    }
+    .boton-contact button {
+        background: #fff;
+        color: #F04444;
+        border: none;
+        padding: 10px 30px;
+        border-radius: 30px;
+        max-height: 50px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+}
+
+@media (max-width: 480px) {
+    /* HEADER */
+    header {
+        padding: 0px;
+    }
+    .logo {
+        margin:15px;
+    }
+    .logo img {
+        height: 50px;
+    }
+    .logo #arriba1 {
+        font-size: 0.75rem;
+    }
+    .logo #abajo1 {
+        font-size: 1rem;
+    }
+    .menu {
+        gap: 5px;
+        margin-right: 10px;
+        padding-right: 15px;
+    }
+    .menu li a {
+        padding: 6px 10px;
+        font-size: 0.5rem;
+        border-width: 2px;
+    }
+    /* PATITAS */
+    .patitas {
+        padding: 20px 15px;
+    }
+    .texto1 p {
+        font-size: 0.8rem;
+        padding: 0 50px;
+    }
+    .patitas #texto2 p{
+        font-size: 35px;
+        padding: 0 20px;
+    }
+    .boton {
+        padding: 10px 25px;
+        font-size: 0.9rem;
+    }
+    /* NOSOTROS */
+    .opiniones {
+        position: relative;
+        padding: 20px 50px;
+    }
+    .nosotros {
+        gap: 0;
+    }
+    .historia {
+        padding: 30px 20px;
+        text-align: center;
+    }
+    .titulo-opinion {
+        padding-top: 30px;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+    .titulo-opinion h3 {
+        font-size: 1.3rem;
+        margin: 0;
+    }
+    .comentarios-carrusel {
+        display: flex;
+        overflow: hidden;
+        flex-wrap: nowrap;
+        gap: 20px;
+        width: 100%;
+    }
+    .comentario {
+        min-width: calc(50% - 10px);
+        max-width: calc(50% - 10px);
+        flex-shrink: 0;
+        border: 3px solid #ccc;
+        border-radius: 20px;
+        padding: 20px 15px;
+        margin: 0;
+        background: #fff;
+    }
+    .comentario img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        flex-shrink: 0;
+    }
+    .texto-comentario {
+        text-align: left;
+    }
+    .comentario strong {
+        font-size: 1rem;
+        display: block;
+        margin-bottom: 8px;
+        color: #000;
+    }
+    .comentario p {
+        font-size: 0.85rem;
+        line-height: 1.4;
+        margin: 0;
+        color: #333;
+    }
+    .flecha-opinion {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 30px;
+        height: 30px;
+        background: #F04444;
+        border: none;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 24px;
+        font-weight: bold;
+        cursor: pointer;
+        z-index: 10;
+        transition: all 0.3s ease;
+    }
+    .flecha-opinion:active {
+        transform: translateY(-50%) scale(0.9);
+    }
+    .flecha-opinion.prev {
+        left: 5px;
+        top:65%;
+    }
+    .flecha-opinion.next {
+        right: 5px;
+        top:65%;
+    }
+    .flecha-opinion:disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+    }
+    .titulo-opinion .flecha {
+        display: none;
+    }
+    .confianza {
+        font-size: 1.5rem;
+        letter-spacing: 0.5px;
+        padding: 15px 5px;
+    }
+    .marcas_general {
+        padding: 25px 60px 40px 50px;
+    }
+    .marca-item {
+        min-width: calc(40% - 10px);
+        max-width: calc(40% - 10px);
+    }
+    .logo-marca {
+        height: 90px;
+        border-radius: 15px;
+    }
+    .marca-nombre {
+        font-size: 0.8rem;
+    }
+    .marca-testimonio {
+        font-size: 0.65rem;
+    }
+    .cuchillo {
+        font-size: 16px;
+    }
+    .cuchillos {
+        gap: 3px;
+    }
+    /* FAQ */
+    .PregFrec {
+        padding: 0 15px 25px 15px;
+    }
+    .faq-titulo {
+        font-size: 1.5rem;
+        letter-spacing: 1px;
+        margin-bottom: 25px;
+    }
+    .faq-item {
+        margin: 0px 40px;
+    }
+    .faq-pregunta-texto {
+        font-size: 0.9rem;
+    }
+    .faq-respuesta-texto {
+        font-size: 0.85rem;
+    }
+    .faq-respuesta {
+        padding-left: 45px;
+    }
+    
+    .footer_cel {
+        display: block;
+        background: #F04444;
+        color: #fff;
+        padding: 30px 20px;
+    }
+    
+    .naveg_foot_cel {
+        text-align: center;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    
+    .naveg_foot_cel .links-footer {
+        padding: 0;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    
+    .naveg_foot_cel .links-footer li {
+        margin: 0;
+    }
+    
+    .naveg_foot_cel .links-footer a {
+        color: #fff;
+        font-weight: 600;
+        font-size: 0.85rem;
+        border-bottom: 2px solid transparent;
+        padding-bottom: 3px;
+    }
+    
+    .info_footer_cel {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .info_footer_cel .logo-footer-top {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 15px;
+        padding: 0;
+    }
+    
+    .info_footer_cel .logo-footer-top img {
+        width: 80px;
+    }
+    
+    .info_footer_cel .footer_title {
+        display: flex;
+        flex-direction: column;
+        line-height: 1;
+        font-family: 'Anton', sans-serif;
+    }
+    
+    .info_footer_cel .footer_title #arriba1 {
+        font-size: 0.9rem;
+        letter-spacing: 1.5px;
+    }
+    
+    .info_footer_cel .footer_title #abajo1 {
+        font-size: 1.4rem;
+    }
+    
+    .info_footer_cel .info-footer h4 {
+        font-size: 1rem;
+        margin-bottom: 8px;
+        letter-spacing: 1px;
+        font-family: 'Inter', sans-serif;
+        text-align: center;
+    }
+    
+    .info_footer_cel .horario {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 10px;
+        text-align: center;
+    }
+    
+    .info_footer_cel .horario li {
+        margin: 3px 0;
+        font-size: 0.85rem;
+    }
+    
+    .info_footer_cel .nota {
+        font-size: 0.75rem;
+        margin: 10px 0 15px;
+        font-style: italic;
+        text-align: center;
+    }
+    
+    .info_footer_cel .redes {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 15px;
+    }
+    
+    .info_footer_cel .redes img {
+        width: 40px;
+    }
+    
+    .footer_cel .contacto-footer {
+        padding: 20px 15px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .footer_cel .contacto-footer h4 {
+        font-size: 1.1rem;
+        margin-bottom: 15px;
+        text-align: center;
+        font-weight: 700;
+        font-family: 'Anton', sans-serif;
+        letter-spacing: 1px;
+    }
+    
+    .form-footer_cel {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+    
+    .form-footer_cel input {
+        width: 100%;
+        max-width: 100%;
+        padding: 12px;          
+        margin-bottom: 12px;
+        border: none;
+        border-radius: 8px;
+        font-size: 0.9rem;
+        outline: none;
+    }
+    
+    .check-text {
+        font-size: 0.75rem;
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 15px;
+        gap: 8px;
+        width: 100%;
+        text-align: left;
+    }
+    
+    .check-text input {
+        transform: scale(1.1);
+        margin-top: 2px;
+        flex-shrink: 0;
+    }
+    
+    .boton-contact {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .boton-contact button {
+        background: #fff;
+        color: #F04444;
+        border: none;
+        padding: 12px 40px;
+        border-radius: 30px;
+        font-size: 0.9rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+} 
